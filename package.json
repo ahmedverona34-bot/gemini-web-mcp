@@ -1,0 +1,53 @@
+{
+  "name": "gemini-web-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server bridging Antigravity, T3 Code, Claude Desktop, Cursor, and any MCP client to Gemini Web via headless Playwright — with file uploads and multi-session browser sharing.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmedverona34-bot/gemini-web-mcp.git"
+  },
+  "homepage": "https://github.com/ahmedverona34-bot/gemini-web-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ahmedverona34-bot/gemini-web-mcp/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gemini-web-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "login": "node dist/index.js --login",
+    "dev": "tsx src/index.ts",
+    "test": "node test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gemini",
+    "antigravity",
+    "playwright"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright-core": "^1.52.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
